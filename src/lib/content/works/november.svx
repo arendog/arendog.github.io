@@ -4,7 +4,7 @@ date: 2026-10-30
 performances: [{date: '2026-10-30', performers: 'Yunus Eshekh-Alonso', location: 'Robinson College Chapel, Cambridge'}]
 caption:
 movements: ['']
-instrumentation: solo Violectra and tape
+instrumentation: solo Violectra, live and fixed electronics
 duration: 5'
 banner_img: {url: '', alt: '', caption: ''}
 audio: {url: '', peaks_url: '', caption: ''}
