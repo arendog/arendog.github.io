@@ -1,15 +1,16 @@
 <script lang="ts">
 	import P5Sketch, { type Sketch } from '@sveltecraft/p5-svelte';
-	import type p5 from 'p5';
+	type P5 = Parameters<Sketch>[0];
+	type Font = Awaited<ReturnType<P5['loadFont']>>;
 
-	const INC_FAST_SPEED = 0.1;
-	const INC_SLOW_SPEED = 0.02;
-	const AMPLITUDE_X = 1.2;
-	const AMPLITUDE_Y = 1.2;
+	const INC_FAST_SPEED = 0.2;
+	const INC_SLOW_SPEED = 0.04;
+	const AMPLITUDE_X = 1.0;
+	const AMPLITUDE_Y = 1.0;
 
 	const sketch: Sketch = (p) => {
-		let fontTactile: p5.Font;
-		let fontMono: p5.Font;
+		let fontTactile: Font;
+		let fontMono: Font;
 		let contours: { x: number; y: number; alpha: number }[][] = [];
 
 		let incFast = 0;

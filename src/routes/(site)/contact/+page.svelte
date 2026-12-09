@@ -1,5 +1,5 @@
 <svelte:head>
-	<title>contact - Alex Rennier</title>
+	<title>contact - Alex Rennie</title>
 </svelte:head>
 
 <h1>contact</h1>

@@ -37,9 +37,9 @@
 						{work.title}
 					</h2>
 				{/if}
-				<!-- {#if work.caption}
+				{#if work.caption}
 					<p class="ml-3 text-left text-sm leading-4 italic">{work.caption}</p>
-				{/if} -->
+				{/if}
 				<div class="ml-3 flex flex-wrap gap-x-4">
 					<p class="text-left text-sm leading-4">{work.instrumentation}</p>
 					<p class="text-left text-sm leading-4">/</p>

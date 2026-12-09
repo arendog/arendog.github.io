@@ -1,0 +1,17 @@
+---
+title: ohne Leib
+date: 2026-12-20
+performances: []
+caption:
+movements: ['']
+instrumentation: live virtual pipe organ (VPO) + 5 prerecorded microtonal VPOs
+duration: 10'
+banner_img: {url: '', alt: '', caption: ''}
+audio: {url: '', peaks_url: '', caption: ''}
+score: {url: '', caption: ''}
+listed: true
+page: false
+tags:
+    solo-chamber: true
+    electronics: true
+---

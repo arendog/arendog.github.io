@@ -1,8 +1,8 @@
 ---
-title: Landscape near Malabata, Tangier
-date: 2026-08-02
+title: Landscape near Malabata, Tangier (incomplete)
+date: 2027-01-20
 performances: []
-caption: commissioned for the Yanfie Trio
+caption:
 movements: ['']
 instrumentation: clarinet, piano, violin
 duration: 8'
