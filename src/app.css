@@ -123,5 +123,5 @@ a {
 	height: 0;
 	overflow: hidden;
 	z-index: -1;
-	content: url('$lib/assets/circle-select.svg');
+	content: url('#lib/assets/circle-select.svg');
 }
