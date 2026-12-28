@@ -1,10 +1,10 @@
 ---
-title: ohne Leib
-date: 2026-12-20
+title: 'Hauptwerk Study I: ohne Leib'
+date: 2027-01-20
 performances: []
 caption:
 movements: ['']
-instrumentation: live virtual pipe organ (VPO), 5 prerecorded microtonal VPOs
+instrumentation: live and preprogrammed virtual pipe organ
 duration: 10'
 banner_img: {url: '', alt: '', caption: ''}
 audio: {url: '', peaks_url: '', caption: ''}

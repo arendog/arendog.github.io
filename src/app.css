@@ -15,7 +15,7 @@
 }
 
 @utility link-circle {
-	@apply bg-[url("$lib/assets/circle-select.svg")];
+	@apply bg-[url("#lib/assets/circle-select.svg")];
 	@apply bg-center;
 	@apply bg-no-repeat;
 	@apply bg-contain;
