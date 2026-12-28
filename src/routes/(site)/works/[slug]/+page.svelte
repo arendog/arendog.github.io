@@ -1,5 +1,5 @@
 <script lang="ts">
-	import AudioPlayer from '$lib/components/AudioPlayer.svelte';
+	import AudioPlayer from '#lib/components/AudioPlayer.svelte';
 
 	let { data } = $props();
 

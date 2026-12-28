@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Nav from '$lib/components/Nav.svelte';
+	import Nav from '#lib/components/Nav.svelte';
 	import Layout from '../+layout.svelte';
 
 	let { children } = $props();
