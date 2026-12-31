@@ -1,5 +1,5 @@
 ---
-title: 'Hauptwerk Study I "ohne Leib"'
+title: 'Hauptwerk Study No. 1 "ohne Leib"'
 date: 2027-01-20
 performances: []
 caption:

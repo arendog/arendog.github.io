@@ -1,79 +1,43 @@
 <script lang="ts">
-	import P5Sketch, { type Sketch } from '@sveltecraft/p5-svelte';
-	type P5 = Parameters<Sketch>[0];
-	type Font = Awaited<ReturnType<P5['loadFont']>>;
+	import { onMount } from 'svelte';
+	import contours from '#lib/assets/logo-contours.json';
 
-	const INC_FAST_SPEED = 0.2;
-	const INC_SLOW_SPEED = 0.04;
-	const AMPLITUDE_X = 1.0;
-	const AMPLITUDE_Y = 1.0;
+	function toPath(phase: number) {
+		return contours
+			.map((points) => {
+				const coords = points.map(({ x, y }) => {
+					phase += 0.2;
+					return `${(x + Math.cos(phase) * 0.6).toFixed(1)} ${(y + Math.sin(phase) * 0.6).toFixed(1)}`;
+				});
+				return `M${coords.join('L')}Z`;
+			})
+			.join('');
+	}
 
-	const sketch: Sketch = (p) => {
-		let fontTactile: Font;
-		let fontMono: Font;
-		let contours: { x: number; y: number; alpha: number }[][] = [];
+	let d = $state(toPath(0));
 
-		let incFast = 0;
-		let incSlow = 0;
-
-		p.setup = async () => {
-			p.createCanvas(330, 150);
-
-			fontTactile = await p.loadFont('/fonts/SyneTactile-Regular.ttf');
-			fontMono = await p.loadFont('/fonts/SyneMono-Regular.ttf');
-
-			p.fill(0);
-			p.noStroke();
-
-			// p.noFill();
-			// p.stroke(0);
-			// p.strokeWeight(2);
-			// p.strokeJoin(p.ROUND);
-			// p.strokeCap(p.ROUND);
-
-			p.textSize(72);
-			const contours1 = fontTactile.textToContours('alex rennie', 5, 60, { sampleFactor: 0.5 });
-
-			p.textSize(48);
-			const contours2 = fontMono.textToContours('composer', 60, 120, { sampleFactor: 0.5 });
-
-			contours = contours1.concat(contours2);
-		};
-
-		p.draw = () => {
-			p.background(p.color('#f2f2f2'));
-
-			incSlow += INC_SLOW_SPEED;
-			incFast = incSlow;
-
-			p.beginShape();
-
-			for (const points of contours) {
-				p.beginContour();
-
-				for (const point of points) {
-					incFast += INC_FAST_SPEED;
-
-					p.vertex(point.x + p.cos(incFast) * AMPLITUDE_X, point.y + p.sin(incFast) * AMPLITUDE_Y);
-				}
-
-				p.endContour();
-			}
-
-			p.endShape(p.CLOSE);
-		};
-	};
+	onMount(() => {
+		let frame = requestAnimationFrame(function tick(ms) {
+			d = toPath(ms * 0.0024); // same speed as 0.04 per frame at 60fps
+			frame = requestAnimationFrame(tick);
+		});
+		return () => cancelAnimationFrame(frame);
+	});
 </script>
 
 <svelte:head>
 	<title>Alex Rennie - composer</title>
 </svelte:head>
 
-<a
-	title="Click to enter"
-	class="flex min-h-screen min-w-screen items-center justify-center"
-	rel="external"
-	href="/about"
->
-	<P5Sketch {sketch} />
-</a>
+<div class="flex min-h-screen min-w-screen flex-col items-center justify-center gap-8">
+	<svg width="330" height="150" viewBox="0 0 330 150" role="img" aria-label="Alex Rennie Composer">
+		<path {d} />
+	</svg>
+	<h2 class="text-3xl">
+		<a title="Set language to English" rel="external" href="/about"> Enter </a>
+		/
+		<!-- <a title="Set language to French" rel="external" href="/about"> --> Entrez <!-- </a> -->
+		/
+		<!-- <a title="Set language to German" rel="external" href="/about"> --> Weiter <!-- </a> -->
+	</h2>
+</div>
