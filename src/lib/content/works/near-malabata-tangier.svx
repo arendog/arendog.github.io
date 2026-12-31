@@ -2,7 +2,7 @@
 title: Landscape near Malabata, Tangier
 date: 2027-01-24
 performances: []
-caption: for Ensemble Alternance
+caption: ''
 movements: ['']
 instrumentation: bass flute, piano, 2 violins, cello
 duration: 8'
