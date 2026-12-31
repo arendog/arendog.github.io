@@ -30,10 +30,10 @@
 </svelte:head>
 
 <div class="flex min-h-screen min-w-screen flex-col items-center justify-center gap-8">
-	<svg width="330" height="150" viewBox="0 0 330 150" role="img" aria-label="Alex Rennie Composer">
+	<svg width="330" height="80" viewBox="0 0 330 80" role="img" aria-label="Alex Rennie Composer">
 		<path {d} />
 	</svg>
-	<h2 class="text-3xl">
+	<h2 class="text-3xl mb-8">
 		<a title="Set language to English" rel="external" href="/about"> Enter </a>
 		/
 		<!-- <a title="Set language to French" rel="external" href="/about"> --> Entrez <!-- </a> -->
