@@ -29,11 +29,16 @@
 	<title>Alex Rennie - composer</title>
 </svelte:head>
 
-<div class="flex min-h-screen min-w-screen flex-col items-center justify-center gap-8">
+<div class="flex min-h-screen min-w-screen flex-col items-center justify-center gap-12">
 	<svg width="330" height="80" viewBox="0 0 330 80" role="img" aria-label="Alex Rennie Composer">
 		<path {d} />
 	</svg>
-	<h2 class="text-3xl mb-8">
+	<img
+		alt="placeholder"
+		class="w-150 rounded-lg drop-shadow-lg"
+		src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Pure_Data_with_many_patches_open_%28showing_netpd_project%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+	/>
+	<h2 class="mb-8 text-3xl">
 		<a title="Set language to English" rel="external" href="/about"> Enter </a>
 		/
 		<!-- <a title="Set language to French" rel="external" href="/about"> --> Entrez <!-- </a> -->
