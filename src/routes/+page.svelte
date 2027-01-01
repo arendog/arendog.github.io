@@ -38,7 +38,7 @@
 		class="w-150 rounded-lg drop-shadow-lg"
 		src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Pure_Data_with_many_patches_open_%28showing_netpd_project%29.png"
 	/> -->
-	<h2 class="text-2xl sm:text-3xl">
+	<h1 class="text-2xl sm:text-3xl">
 		<a
 			class="py-2 hover:link-circle lg:p-3"
 			title="Set language to English"
@@ -53,5 +53,5 @@
 		/
 		<!-- <a class="py-2 lg:p-3 hover:link-circle" title="Set language to German" rel="external" href="/about"> -->
 		Weiter <!-- </a> -->
-	</h2>
+	</h1>
 </div>
