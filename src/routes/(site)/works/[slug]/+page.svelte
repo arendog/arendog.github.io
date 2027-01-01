@@ -128,14 +128,14 @@
 
 	<div class="mt-8 contents gap-6 lg:mt-30 lg:flex lg:flex-col">
 		<div class="order-first">
-			<h1 class="mb-1 leading-8">{work.title} ({year})</h1>
+			<h1 class="mb-1">{work.title} ({year})</h1>
 			{#if work.caption}
-				<p class="mb-1 text-left text-base leading-5 italic">{work.caption}</p>
+				<h3 class="text-left leading-5">{work.caption}</h3>
 			{/if}
-			<div class="flex flex-wrap gap-x-4">
-				<p class="text-left text-sm leading-4">{work.instrumentation}</p>
-				<p class="text-left text-sm leading-4">/</p>
-				<p class="text-left text-sm leading-4">{work.duration}</p>
+			<div class="flex flex-wrap gap-x-4 text-left leading-6">
+				<h3>{work.instrumentation}</h3>
+				<h3>/</h3>
+				<h3>{work.duration}</h3>
 			</div>
 		</div>
 		<Content />

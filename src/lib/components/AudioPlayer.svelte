@@ -120,13 +120,13 @@
 				id="time"
 				class="pointer-events-none absolute inset-y-3/4 left-0 z-10 size-min w-9 rounded-tr-md bg-white/90 px-1 text-sm whitespace-nowrap"
 			>
-				<p class="font-syne-mono">{formattedTime}</p>
+				<p class="font-share-tech">{formattedTime}</p>
 			</div>
 			<div
 				id="duration"
 				class="pointer-events-none absolute inset-y-3/4 right-0 z-10 size-min w-9 rounded-tl-md bg-white/90 px-1 text-sm"
 			>
-				<p class="font-syne-mono">{formattedDuration}</p>
+				<p class="font-share-tech">{formattedDuration}</p>
 			</div>
 		</div>
 	</div>

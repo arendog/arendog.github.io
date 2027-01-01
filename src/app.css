@@ -7,9 +7,7 @@
 	--color-primary: #0800ff;
 	--color-background: #f2f2f2;
 
-	--font-syne-mono: 'Syne Mono', Courier New, Courier, monospace;
-	--font-syne-tactile: 'Syne Tactile', sans-serif;
-	--font-happy-times: Happy Times, Times New Roman, Times, serif;
+	--font-share-tech: Share Tech, Courier New, Courier, monospace;
 
 	--breakpoint-lg: 900px;
 }
@@ -39,15 +37,15 @@
 }
 
 @font-face {
-	font-family: Syne Mono;
-	src: url('/fonts/SyneMono-Regular.woff2') format('woff2');
+	font-family: Share Tech;
+	src: url('/fonts/ShareTech-Regular.woff2') format('woff2');
 	font-weight: normal;
 	font-style: normal;
 }
 
 @font-face {
-	font-family: Syne Tactile;
-	src: url('/fonts/SyneTactile-Regular.woff2') format('woff2');
+	font-family: Xanh Mono;
+	src: url('/fonts/XanhMono-Regular.woff2') format('woff2');
 	font-weight: normal;
 	font-style: normal;
 }
@@ -75,30 +73,30 @@
 
 h1 {
 	font-family:
-		Syne Mono,
+		Xanh Mono,
 		Courier New,
 		Courier,
 		monospace;
-	font-size: 30px;
+	font-size: 32px;
 	line-height: 40px;
 }
 h2 {
 	font-family:
-		Syne Mono,
+		Share Tech,
 		Courier New,
 		Courier,
 		monospace;
-	font-size: 20px;
-	line-height: 26px;
+	font-size: 24px;
+	line-height: 30px;
 }
 h3 {
 	font-family:
-		Syne Mono,
+		Share Tech,
 		Courier New,
 		Courier,
 		monospace;
-	font-size: 16px;
-	line-height: 21px;
+	font-size: 18px;
+	line-height: 24px;
 }
 
 p {
