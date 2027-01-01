@@ -29,7 +29,7 @@
 	<title>Alex Rennie - composer</title>
 </svelte:head>
 
-<div class="mb-8 flex min-h-screen min-w-screen flex-col items-center justify-center gap-8 px-2">
+<div class="flex min-h-screen min-w-screen flex-col items-center justify-center gap-8 px-2 pb-8">
 	<svg class="max-w-100" viewBox="0 0 330 80" role="img" aria-label="Alex Rennie Composer">
 		<path {d} />
 	</svg>
