@@ -1,5 +1,5 @@
 ---
-title: November (incomplete)
+title: November
 date: 2026-10-30
 performances: [{date: '2026-10-30', performers: 'Yunus Eshekh-Alonso', location: 'Robinson College Chapel, Cambridge'}]
 caption:

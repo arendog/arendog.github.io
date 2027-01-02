@@ -63,10 +63,10 @@
 					<h2 class="leading-8">performances</h2>
 					{#each work.performances as performance (performance.date)}
 						<div class="space-y-1">
-							<p class="text-left text-sm font-bold">
+							<p class="text-left font-bold">
 								{formatDate(performance.date)}
 							</p>
-							<p class="ml-3 text-left leading-4">
+							<p class="ml-4 text-left leading-4">
 								{performance.performers}; {performance.location}
 							</p>
 						</div>
